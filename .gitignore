@@ -1,0 +1,6 @@
+.env
+.venv/
+logs/
+data/chroma/
+__pycache__/
+tests/*_results.json

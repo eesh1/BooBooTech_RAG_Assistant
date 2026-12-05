@@ -1,0 +1,37 @@
+[
+    {
+    "id": 1,
+    "type": "answer",
+    "question": "how many casual leaves per year?",
+    "expected_source": "hr_leave_policy.pdf",
+    "keywords": ["12 days"]
+  },
+  {
+    "id": 2,
+    "type": "answer",
+    "question": "what is reimbursement limit for local travel?",
+    "expected_source": "expense_reimbursement_process.docx",
+    "keywords": ["1,500"]
+  },
+  {
+    "id": 3,
+    "type": "answer",
+    "question": "what is minimum character length for passwords?",
+    "expected_source": "it_security_policy.pdf",
+    "keywords": ["12 characters"]
+},
+{
+    "id": 4,
+    "type": "answer",
+    "question": "How many days per week must employees work from the office?",
+    "expected_source": "product_support_faq.csv",
+    "keywords": ["3 days"]
+},
+{
+    "id": 5,
+    "type": "answer",
+    "question": "what is ishita rao's office location?",
+    "expected_source": "employee_directory.csv",
+    "keywords": ["Bengaluru","Whitefield"]
+}
+]
